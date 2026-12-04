@@ -53,3 +53,9 @@ python3 -m unittest discover -s tests
 ```
 
 现行 Codex 的自定义角色 TOML 中固定的模型与思考档会优先于派发时传入的值，因此按次选模使用不固定模型的 ExpertAdvisor；参见[官方子 Agent 文档](https://learn.chatgpt.com/docs/agent-configuration/subagents#custom-agents)。
+## 延伸阅读
+
+这套多角色并行与验收分工来自日常工程实践，相关拆解见 [Oil Book](https://book.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=codex-team-mode-readme-zh)：
+
+- [《怎样用好子 Agent》](https://book.oiloil.org/articles/subagent-workflow?utm_source=github&utm_medium=referral&utm_campaign=codex-team-mode-readme-zh)
+- [《如何使用 AI 长期开发一个复杂项目》](https://book.oiloil.org/articles/agent-long-project-management?utm_source=github&utm_medium=referral&utm_campaign=codex-team-mode-readme-zh)
